@@ -1,0 +1,31 @@
+<h2 class="text-center mb-4">{{title}}</h2>
+
+<form action="/update/{{student.id}}" method="POST"
+      class="card shadow-sm p-4 mx-auto" style="max-width:500px;">
+
+  <input type="text" name="name" value="{{student.name}}"
+         class="form-control mb-2 {{#if errors.name}}is-invalid{{/if}}">
+  {{#if errors.name}}<div class="invalid-feedback d-block">{{errors.name}}</div>{{/if}}
+
+  <input type="number" name="classRoll" value="{{student.classRoll}}"
+         class="form-control mb-2 {{#if errors.classRoll}}is-invalid{{/if}}">
+  {{#if errors.classRoll}}<div class="invalid-feedback d-block">{{errors.classRoll}}</div>{{/if}}
+
+  <input type="text" name="department" value="{{student.department}}"
+         class="form-control mb-2 {{#if errors.department}}is-invalid{{/if}}">
+  {{#if errors.department}}<div class="invalid-feedback d-block">{{errors.department}}</div>{{/if}}
+
+  <input type="text" name="year" value="{{student.year}}"
+         class="form-control mb-2 {{#if errors.year}}is-invalid{{/if}}">
+  {{#if errors.year}}<div class="invalid-feedback d-block">{{errors.year}}</div>{{/if}}
+
+  <input type="text" name="semester" value="{{student.semester}}"
+         class="form-control mb-2 {{#if errors.semester}}is-invalid{{/if}}">
+  {{#if errors.semester}}<div class="invalid-feedback d-block">{{errors.semester}}</div>{{/if}}
+
+  <input type="text" name="address" value="{{student.address}}"
+         class="form-control mb-3 {{#if errors.address}}is-invalid{{/if}}">
+  {{#if errors.address}}<div class="invalid-feedback d-block">{{errors.address}}</div>{{/if}}
+
+  <button type="submit" class="btn btn-success w-100">Update</button>
+</form>

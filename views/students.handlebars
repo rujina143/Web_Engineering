@@ -1,0 +1,37 @@
+<h2 class="text-center mb-4">{{title}}</h2>
+
+<table class="table table-hover shadow-sm">
+  <thead class="table-light">
+    <tr>
+      <th>ID</th>
+      <th>Name</th>
+      <th>Class Roll</th>
+      <th>Department</th>
+      <th>Year</th>
+      <th>Semester</th>
+      <th>Address</th>
+      <th>Actions</th>
+    </tr>
+  </thead>
+  <tbody>
+    {{#each students}}
+    <tr>
+      <td>{{id}}</td>
+      <td>{{name}}</td>
+      <td>{{classRoll}}</td>
+      <td>{{department}}</td>
+      <td>{{year}}</td>
+      <td>{{semester}}</td>
+      <td>{{address}}</td>
+      <td>
+        <a href="/edit/{{id}}" class="btn btn-sm btn-outline-success">Edit</a>
+        <a href="/delete/{{id}}" onclick="return confirm('Are you sure?')" class="btn btn-sm btn-outline-danger">Delete</a>
+      </td>
+    </tr>
+    {{/each}}
+  </tbody>
+</table>
+
+<div class="text-center mt-3">
+  <a href="/" class="btn btn-outline-primary">➕ Add New Student</a>
+</div>
